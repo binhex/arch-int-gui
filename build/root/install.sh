@@ -60,7 +60,7 @@ aur.sh --aur-package "${aur_packages}"
 # python
 ####
 
-python.sh --create-virtualenv 'yes' --create-pyenv 'yes' --pyenv-version '3.12' --pip-packages 'pyxdg numpy cffi websockify'
+python.sh --create-virtualenv 'yes' --create-pyenv 'yes' --pyenv-version '3.14' --pip-packages 'pyxdg numpy cffi websockify'
 
 # config - look and feel
 ####
